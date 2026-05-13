@@ -1,0 +1,7 @@
+.nextflow*
+work/
+extracted/
+test_output/
+*.log
+*.swp
+.DS_Store
